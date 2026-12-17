@@ -8,7 +8,7 @@
 /** Domínio público da loja. Troque quando publicar em domínio próprio. */
 export const SITE_URL =
   (import.meta.env.VITE_SITE_URL as string | undefined)?.replace(/\/+$/, '') ||
-  'https://lojinha-da-chelly.vercel.app';
+  'https://lojinha-da-chelly.onrender.com';
 
 export const SITE = {
   name: 'Chelly Shop',

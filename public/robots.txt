@@ -9,7 +9,7 @@ Disallow: /offline.html
 Disallow: /icons/
 
 # Onde está o mapa do site.
-Sitemap: https://lojinha-da-chelly.vercel.app/sitemap.xml
+Sitemap: https://lojinha-da-chelly.onrender.com/sitemap.xml
 
 # Regras específicas por robô -------------------------------------------
 

@@ -9,50 +9,50 @@
   canonical quando o visitante troca de aba.
 
   Ao publicar em domínio próprio:
-    1. troque todas as ocorrências de https://lojinha-da-chelly.vercel.app
+    1. troque todas as ocorrências de https://lojinha-da-chelly.onrender.com
     2. atualize <lastmod> quando mudar algo relevante
     3. envie o arquivo no Google Search Console -> Sitemaps
 -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://lojinha-da-chelly.vercel.app/</loc>
-    <lastmod>2026-10-16</lastmod>
+    <loc>https://lojinha-da-chelly.onrender.com/</loc>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://lojinha-da-chelly.vercel.app/?categoria=perfumes</loc>
-    <lastmod>2026-10-16</lastmod>
+    <loc>https://lojinha-da-chelly.onrender.com/?categoria=perfumes</loc>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://lojinha-da-chelly.vercel.app/?categoria=skincare</loc>
-    <lastmod>2026-10-16</lastmod>
+    <loc>https://lojinha-da-chelly.onrender.com/?categoria=skincare</loc>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://lojinha-da-chelly.vercel.app/?categoria=make</loc>
-    <lastmod>2026-10-16</lastmod>
+    <loc>https://lojinha-da-chelly.onrender.com/?categoria=make</loc>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://lojinha-da-chelly.vercel.app/?categoria=cabelo</loc>
-    <lastmod>2026-10-16</lastmod>
+    <loc>https://lojinha-da-chelly.onrender.com/?categoria=cabelo</loc>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://lojinha-da-chelly.vercel.app/?categoria=corpo</loc>
-    <lastmod>2026-10-16</lastmod>
+    <loc>https://lojinha-da-chelly.onrender.com/?categoria=corpo</loc>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://lojinha-da-chelly.vercel.app/?ordenar=price-asc</loc>
-    <lastmod>2026-10-16</lastmod>
+    <loc>https://lojinha-da-chelly.onrender.com/?ordenar=price-asc</loc>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
   </url>
