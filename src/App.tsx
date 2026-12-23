@@ -528,7 +528,7 @@ export default function App() {
           <>
             <HeroBanner products={featured} onSelect={setSelectedProduct} economical={economical} />
 
-            <HeroHeader productCount={products.length} />
+            <HeroHeader productCount={products.length} whatsapp={store.wpp} />
 
             {/* Anúncio após a vitrine — nunca antes do primeiro conteúdo. */}
             <AdSlot variant="horizontal" className="mb-8" />
