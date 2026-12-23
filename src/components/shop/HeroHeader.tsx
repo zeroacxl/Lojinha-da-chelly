@@ -1,19 +1,26 @@
 import { memo } from 'react';
-import { MapPin } from 'lucide-react';
+import { MapPin, MessageCircle, ShoppingBag } from 'lucide-react';
 import { CATEGORIES, SITE } from '../../config/site';
+import { waLink } from '../../utils/format';
 
 /**
  * Faixa institucional.
  *
- * Mudança de SEO importante: aqui mora o `<h1>` da página (nome da loja + o
- * que ela vende + cidade). Antes a página inteira não tinha nenhum `<h1>` —
- * o Google usa a hierarquia de títulos para entender o assunto, e sem `<h1>`
- * a loja competia por termos errados.
+ * Aqui mora o `<h1>` da página (nome da loja + o que ela vende + cidade).
+ * Também mora a ação principal: quem chega pela primeira vez precisa ver,
+ * sem rolar a página, como compra (catálogo) e como fala com a loja
+ * (WhatsApp). Sem esses dois botões, a vitrine bonita não vira pedido.
  */
 
 const HIGHLIGHTS = CATEGORIES.filter((c) => c.id !== 'todos').slice(0, 4);
 
-export const HeroHeader = memo(function HeroHeader({ productCount }: { productCount: number }) {
+interface HeroHeaderProps {
+  productCount: number;
+  whatsapp?: string;
+}
+
+export const HeroHeader = memo(function HeroHeader({ productCount, whatsapp }: HeroHeaderProps) {
+  const contact = whatsapp ? waLink(whatsapp, 'Olá! Vim pelo site da Chelly Shop e quero saber mais sobre os produtos.') : null;
   return (
     <header className="relative mb-10 flex flex-col items-center justify-between gap-8 overflow-hidden rounded-[2rem] bg-slate p-8 text-white md:flex-row md:p-12">
       <div className="relative z-10 text-center md:text-left">
@@ -31,7 +38,30 @@ export const HeroHeader = memo(function HeroHeader({ productCount }: { productCo
           {productCount > 0 ? ` ${productCount} produtos prontos para entrega.` : ''}
         </p>
 
-        <div className="mt-6 inline-flex w-fit items-center gap-2 rounded-lg border border-rose/20 bg-rose/10 px-3 py-1.5 text-[0.6rem] font-bold tracking-widest text-rose-light uppercase">
+        <div className="mt-6 flex flex-col items-center gap-3 sm:flex-row md:justify-start sm:justify-center">
+          <a
+            href="#catalogo"
+            className="btn-primary flex w-full items-center justify-center gap-2 px-6 py-3.5 text-[0.7rem] sm:w-auto"
+          >
+            <ShoppingBag size={16} aria-hidden="true" /> Ver o catálogo
+          </a>
+          {contact && (
+            <a
+              href={contact}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="flex w-full items-center justify-center gap-2 rounded-2xl border-2 border-white/25 px-6 py-3.5 text-[0.7rem] font-black tracking-widest text-white uppercase transition-colors hover:bg-white/10 sm:w-auto"
+            >
+              <MessageCircle size={16} aria-hidden="true" /> Pedir pelo WhatsApp
+            </a>
+          )}
+        </div>
+
+        <p className="mt-4 text-[0.65rem] font-bold tracking-wider text-white/50 uppercase">
+          Pagamento com Pix · Pedido combinado no WhatsApp
+        </p>
+
+        <div className="mt-4 inline-flex w-fit items-center gap-2 rounded-lg border border-rose/20 bg-rose/10 px-3 py-1.5 text-[0.6rem] font-bold tracking-widest text-rose-light uppercase">
           <MapPin size={12} strokeWidth={3} aria-hidden="true" />
           Entregas exclusivas em {SITE.address.city} - {SITE.address.state}
         </div>
@@ -53,7 +83,6 @@ export const HeroHeader = memo(function HeroHeader({ productCount }: { productCo
         ))}
       </ul>
 
-      {/* Brilhos decorativos — fora do fluxo de acessibilidade */}
       <div
         className="pointer-events-none absolute -top-[60px] -right-[60px] h-80 w-80 rounded-full bg-blue/10 blur-3xl"
         aria-hidden="true"
